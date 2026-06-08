@@ -1,0 +1,29 @@
+<!---Counter App (Web Version)--->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter App</title>
+    <link rel="stylesheet" href="counter.css">
+</head>
+<body>
+    <!-- Navigation/Heading Bar -->
+    <header>
+        <h1 class="heading">Counter App</h1>
+    </header>
+
+    <!-- Main Content Area -->
+     <main>
+        <div class="counter-container">
+            <div class="counter-display">
+                <button class="counter-btn increment" aria-label="Increase count">+</button>
+                <span id="counter-value">0</span>
+                <button class="counter-btn decrement" aria-label="Decrease count">-</button>
+            </div>
+            <button id="reset-btn" aria-label="Reset counter">Reset</button>
+        </div>
+     </main>
+    <script src="counter.js"></script>
+</body>
+</html>
